@@ -1,0 +1,84 @@
+Sample: doggy, character ref only in stage 1, then frame chaining
+
+======================================================================
+OK [play] doggy | Stage 1 - Introduction | 15s | partner=from_frame | character_1-><Picture 1>
+======================================================================
+subject_definitions:
+<Subject 1> is the adult woman depicted in the character reference image (<Picture 1>). Maintain the exact face, hair, skin tone, and body proportions of the reference.
+
+summary: [reference generation] The target video is one continuous shot of <Subject 1> and her adult partner in a private bedroom scene. The appearance of <Subject 1> is locked to the character reference (<Picture 1>).
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - the identity from <Picture 1> remains consistent; only expression, pose, clothing state, and movement change as described.
+
+detailed_description:
+The target video is in a Live-action, cinematic, soft warm practical lighting, shallow depth of field style, filmed as one continuous shot. The camera holds a static medium shot from the side-rear, framing her arched back, her face turned toward camera, and his hands on her hips.
+[Shot 1] <Subject 1> kneels on all fours on the bed, back arched, looking back over her shoulder at the adult man kneeling behind her. He slides his hands over her hips and buttocks, teasing her entrance with the head of his erect penis while she pushes back against him impatiently. Her fingers clutch the sheet, her whole body trembling with anticipation as he holds her hips still and makes her wait.
+  <Subject 1> (S1), impatient and pleading, looking back at him, says: <d>[Japanese] 焦らさないで、奥まで欲しいの……</d>
+  The adult man (S2), in a low breathless voice, says: <d>[Japanese] そんなに欲しいなら、声に出して言ってみな</d>
+  This is the first clip of a three-clip sequence. It ends before the main act, in a clear held pose that the next clip can continue from. Nobody climaxes in this clip.
+  Keep exactly the same two adults, faces, hairstyles, body proportions, room, bedding, and lighting throughout the clip. No additional people enter the frame. No subtitles, no on-screen text, no watermark.
+
+overall_soundscape: Sheets rustling under her knees, her impatient breathing, skin sliding over skin, and a teasing low laugh from him.
+non_diegetic_music: N/A
+
+======================================================================
+OK [play] doggy | Stage 2 - Main Act | 15s | partner=from_frame | character_1-><Picture 1>, frame-><Picture 2>
+======================================================================
+subject_definitions:
+<Subject 1> is the adult woman depicted in the character reference image (<Picture 1>). Maintain the exact face, hair, clothing, skin tone, and body proportions of the reference.
+<Picture 2> is the first frame of [Shot 1], showing <Subject 1> in the exact pose, framing, composition, and lighting of the image.
+
+summary: [reference generation + keyframe completion] The target video is one continuous shot of <Subject 1> and her adult partner in a private bedroom scene. The appearance of <Subject 1> is locked to the character reference (<Picture 1>). The clip opens exactly on <Picture 2> and continues forward from it.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - the identity from <Picture 1> remains consistent; only expression, pose, clothing state, and movement change as described.
+<Picture 2> ([Shot 1] first frame): fully_preserved - the video opens on the exact composition, pose, framing, and lighting of <Picture 2> (excluding subject identity mapping), then develops forward continuously from that moment.
+
+detailed_description:
+The target video is in a Live-action, cinematic, soft warm practical lighting, shallow depth of field style, filmed as one continuous shot. The camera holds a static medium shot from the side, keeping her arched back, expressive face, and their joined hips in frame.
+[Shot 1] the adult man grips <Subject 1>'s hips and thrusts deep into her from behind, the rhythm building from slow and heavy to fast and hard. Her back arches further, her head drops between her arms, then lifts as she cries out with each thrust; her buttocks ripple against his hips and her fingers twist in the sheet. He leans over her back, one hand sliding around to rub her clitoris in time with the thrusts.
+  <Subject 1> (S1), loud, broken cries between thrusts, says: <d>[Japanese] あんっ、あんっ……奥、すごい当たってる……！</d>
+  The adult man (S2), in a low breathless voice, says: <d>[Japanese] 締め付け、すごいぞ……もっと感じろ</d>
+  This is the second clip of a three-clip sequence and continues directly from the previous clip's final moment. The act is already under way; it builds toward the peak but nobody climaxes yet. It ends at the point of highest tension, in a clear held pose.
+  Keep exactly the same two adults, faces, hairstyles, body proportions, room, bedding, and lighting throughout the clip. No additional people enter the frame. No subtitles, no on-screen text, no watermark.
+
+overall_soundscape: Loud wet thrusting sounds and skin slapping in rhythm, her sharp cries, heavy breathing, and the bed frame shaking.
+non_diegetic_music: N/A
+
+======================================================================
+OK [play] doggy | Stage 3 - Finish | 15s | partner=from_frame | character_1-><Picture 1>, frame-><Picture 2>
+======================================================================
+subject_definitions:
+<Subject 1> is the adult woman depicted in the character reference image (<Picture 1>). Maintain the exact face, hair, clothing, skin tone, and body proportions of the reference.
+<Picture 2> is the first frame of [Shot 1], showing <Subject 1> in the exact pose, framing, composition, and lighting of the image.
+
+summary: [reference generation + keyframe completion] The target video is one continuous shot of <Subject 1> and her adult partner in a private bedroom scene. The appearance of <Subject 1> is locked to the character reference (<Picture 1>). The clip opens exactly on <Picture 2> and continues forward from it.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - the identity from <Picture 1> remains consistent; only expression, pose, clothing state, and movement change as described.
+<Picture 2> ([Shot 1] first frame): fully_preserved - the video opens on the exact composition, pose, framing, and lighting of <Picture 2> (excluding subject identity mapping), then develops forward continuously from that moment.
+
+detailed_description:
+The target video is in a Live-action, cinematic, soft warm practical lighting, shallow depth of field style, filmed as one continuous shot. The camera pushes in with small amplitude at slow speed toward her face in profile, then holds through the collapse.
+[Shot 1] The thrusting turns frantic, <Subject 1> burying her face in the pillow and screaming into it as orgasm shakes her whole body, her legs trembling. the adult man thrusts deep and ejaculates inside her, holding her hips tight against him while his body pulses. He slowly lowers her onto the bed and lies beside her, stroking her back as she pants weakly, still shuddering with aftershocks.
+  <Subject 1> (S1), screaming into the pillow, then weak and shaky, says: <d>[Japanese] 中に出して、奥でいっぱい出して……！</d>
+  The adult man (S2), in a low breathless voice, says: <d>[Japanese] 出る……全部、中に出す……！</d>
+  This is the final clip of a three-clip sequence and continues directly from the previous clip's final moment. The climax happens inside this clip, followed by several seconds of relaxed afterglow. It ends on a calm, settled composition.
+  Keep exactly the same two adults, faces, hairstyles, body proportions, room, bedding, and lighting throughout the clip. No additional people enter the frame. No subtitles, no on-screen text, no watermark.
+
+overall_soundscape: Frantic wet rhythm, muffled screams into the pillow, a deep groan, then trembling breath and settling sheets.
+non_diegetic_music: N/A
+
+======================================================================
+Sample: no references (T2VA), stage 2
+OK [play] lotus | Stage 2 - Main Act | 15s | partner=from_frame | no refs (T2VA)
+integrated_multimodal_description: The target video is in a Live-action, cinematic, soft warm practical lighting, shallow depth of field style, filmed as one continuous shot. The camera holds a static medium shot from the side, framing their entwined upper bodies and slow rocking motion.
+[Shot 1] the adult woman in her late twenties lowers herself onto the adult man and they move together in slow, deep rocking motions, chests pressed together and arms wrapped around each other. The movement is intimate rather than fast: she grinds in small circles, he lifts her hips in rhythm, and they kiss between soft moans. Her expression melts with pleasure, eyes half closed, completely held in his arms.
+  the adult woman in her late twenties (S1), melting, affectionate, moaning between kisses, says: <d>[Japanese] あん……奥まで入ってる、気持ちいい……</d>
+  The adult man (S2), in a low breathless voice, says: <d>[Japanese] 中、すごく熱い……好きだよ</d>
+  This is the second clip of a three-clip sequence and continues directly from the previous clip's final moment. The act is already under way; it builds toward the peak but nobody climaxes yet. It ends at the point of highest tension, in a clear held pose.
+  Keep exactly the same two adults, faces, hairstyles, body proportions, room, bedding, and lighting throughout the clip. No additional people enter the frame. No subtitles, no on-screen text, no watermark.
+
+overall_soundscape: Slow wet grinding sounds, soft kissing, mutual moaning, and sheets shifting gently beneath them.
+non_diegetic_music: N/A

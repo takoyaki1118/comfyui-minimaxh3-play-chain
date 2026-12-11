@@ -1,0 +1,11 @@
+[project]
+name = "comfyui-minimaxh3-play-chain"
+version = "1.0.0"
+description = "MiniMax H3 three-stage play chain: prompt and character/frame/audio references for 15s x 3 clips"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.comfy]
+PublisherId = "takoyaki1118"
+DisplayName = "MiniMax H3 Play Chain"
